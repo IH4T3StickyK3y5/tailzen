@@ -1,3 +1,15 @@
+<p align="center"><img src="flutter/assets/logo_light.png" alt="Tailzen" height="60"></p>
+
+> **Tailzen** is a personal remote desktop for my own PCs, connecting only over [Tailscale](https://tailscale.com). It is a fork of [RustDesk](https://github.com/rustdesk/rustdesk) (AGPL-3.0): the remote desktop engine below is RustDesk's work, credited to its authors.
+>
+> **What Tailzen changes:** its own name and icons; peers connect straight to each other's Tailscale address, so RustDesk's ID, relay and update servers are never used; only Tailscale addresses (`100.64.0.0/10`, `fd7a:115c:a1e0::/48`) may connect; a permanent password; H.264, best quality and Map keyboard mode by default. The changes live in `src/tailzen.rs`, the icons and `.github/workflows/tailzen.yml` (Windows x64 build).
+>
+> **Get it:** download `Tailzen-<version>.exe` from [Releases](../../releases). **Connect:** on the PC to control, open Tailzen and set a permanent password under Settings → Security. On the other device, type that PC's Tailscale IP (from the Tailscale app) into Tailzen and connect.
+>
+> The rest of this README is RustDesk's.
+
+---
+
 <p align="center">
   <img src="res/logo-header.svg" alt="RustDesk - Your remote desktop"><br>
   <a href="#raw-steps-to-build">Build</a> •
